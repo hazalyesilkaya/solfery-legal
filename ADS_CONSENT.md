@@ -16,7 +16,7 @@ Uygulamanın ücretsiz sürümünde **Google AdMob** aracılığıyla şu reklam
 
 Banner reklam yoktur ve **çalma sırasında reklam gösterilmez.** Solfery Pro aboneleri ve Ömür boyu reklamsız satın alanlar reklam görmez.
 
-Bu metin, size kişisel verilerinizin **kişiselleştirilmiş reklam** amacıyla işlenmesine açık rıza verip vermeme seçeneği sunar. Seçiminiz, Uygulamada Google AdMob’un **Kullanıcı Mesajlaşma Platformu (UMP)** ile gösterilen **onay ekranında** alınır. Bu ekran, gerekli olduğunda Uygulamanın ilk açılışında ve tercihinizi değiştirmek istediğinizde gösterilir; reklamlar bu seçimden sonra yüklenir.
+Bu metin, size kişisel verilerinizin **kişiselleştirilmiş reklam** amacıyla işlenmesine açık rıza verip vermeme seçeneği sunar. Kişiselleştirilmiş reklam onayı, Uygulamada **Ayarlar → Gizlilik ayarları** bölümündeki **anahtarla** verilir. Bu anahtar **varsayılan olarak kapalıdır**; onayınızı aynı anahtardan **her zaman geri alabilirsiniz.** AB/AEA ve Birleşik Krallık’taki kullanıcılara ayrıca Google’ın **onay formu** (Kullanıcı Mesajlaşma Platformu, UMP) da gösterilir.
 
 Bu metin [Gizlilik Politikası ve Aydınlatma Metni](privacy.html)’nden **ayrıdır.** Aydınlatma metni yalnızca bilgilendirme amaçlıdır ve onay gerektirmez; bu metin ise **sizin özgür seçiminize** bağlıdır.
 
@@ -69,7 +69,7 @@ The free version of the App shows the following ads through **Google AdMob**:
 
 There are no banner ads and **no ads are shown during playback.** Solfery Pro subscribers and Lifetime Ad-Free purchasers see no ads.
 
-This notice lets you choose whether to give explicit consent to the processing of your personal data for **personalised advertising.** Your choice is collected in the App on the **consent screen** shown through Google AdMob’s **User Messaging Platform (UMP)**. This screen appears when required on first launch, and whenever you want to change your choice; ads are loaded only after you make it.
+This notice lets you choose whether to give explicit consent to the processing of your personal data for **personalised advertising.** Consent to personalised ads is given with the **toggle** in the App under **Settings → Privacy settings**. The toggle is **off by default**, and you can **withdraw your consent at any time** with the same toggle. Users in the EU/EEA and the UK are also shown Google’s **consent form** (User Messaging Platform, UMP).
 
 It is **separate** from the [Privacy Policy](privacy.html). The Privacy Policy is for information only and needs no acceptance; this notice depends on **your free choice.**
 

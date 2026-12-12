@@ -183,7 +183,7 @@ Belirtilen fiyatlar Türkiye için geçerlidir ve vergiler dâhildir. Türkiye d
 - Google’ın iade süresi geçtiyse **yesilkayahazal@gmail.com** adresine başvurabilirsiniz.
 - Ayıplı hizmet dâhil, 6502 sayılı Kanun ve ikamet ettiğiniz ülkenin emredici tüketici hukukundan doğan haklarınız saklıdır.
 
-**14.8 Satın alımların geri yüklenmesi.** Uygulamada hesap sistemi olmadığından satın alımlar **Google Play hesabınıza** bağlıdır. Uygulamayı aynı Google Play hesabıyla yeniden yüklediğinizde veya başka bir cihazda kullandığınızda satın alımlarınız **otomatik olarak geri gelir.** Gerekirse **Ayarlar → “Satın alımları geri yükle”** seçeneğini kullanabilirsiniz. Ödüllü reklamla kazanılan reklamsız süre bir satın alma değildir; geri yüklenmez ve başka cihaza aktarılmaz.
+**14.8 Satın alımların geri yüklenmesi.** Uygulamada hesap sistemi olmadığından satın alımlar **Google Play hesabınıza** bağlıdır. Uygulamayı aynı Google Play hesabıyla yeniden yüklediğinizde veya başka bir cihazda kullandığınızda satın alımlarınız **otomatik olarak geri gelir.** Gerekirse **Pro sayfasının altındaki “Geri yükle” bağlantısını** kullanabilirsiniz. Ödüllü reklamla kazanılan reklamsız süre bir satın alma değildir; geri yüklenmez ve başka cihaza aktarılmaz.
 
 **14.9 Premium kapsamındaki değişiklikler.**
 - Premium’un temel vaadi **reklamsız kullanımdır.** Uygulamanın özellikleri ücretsiz sürümde de açıktır; Premium kapsamına ileride ek avantajlar eklenebilir.
@@ -413,7 +413,7 @@ The prices stated apply in Türkiye and include taxes. Outside Türkiye, the loc
 - If Google’s refund window has passed, you may contact **yesilkayahazal@gmail.com**.
 - Your rights under mandatory consumer law, including for defective services, are unaffected.
 
-**14.8 Restoring purchases.** As the App has no accounts, purchases are tied to your **Google Play account**. When you reinstall the App or use it on another device with the same Google Play account, your purchases are **restored automatically.** If needed, use **Settings → “Restore purchases”**. Ad-free time earned through a rewarded ad is not a purchase; it is not restored and does not transfer to other devices.
+**14.8 Restoring purchases.** As the App has no accounts, purchases are tied to your **Google Play account**. When you reinstall the App or use it on another device with the same Google Play account, your purchases are **restored automatically.** If needed, use the **“Restore” link at the bottom of the Pro page**. Ad-free time earned through a rewarded ad is not a purchase; it is not restored and does not transfer to other devices.
 
 **14.9 Changes to Premium.**
 - Premium’s core promise is **ad-free use.** The App’s features are also available in the free version; additional benefits may be added to Premium in the future.
