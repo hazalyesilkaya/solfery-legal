@@ -46,7 +46,7 @@ Reklam verileri Google’ın Türkiye dışındaki (ağırlıklı olarak ABD’d
 
 ### 5. Rızamı Nasıl Geri Çekerim?
 Rızanızı **istediğiniz an, gerekçe göstermeden** geri çekebilirsiniz:
-- Uygulamada **Ayarlar → Gizlilik ayarları** bölümünden: bu seçenek AdMob/UMP onay ekranını yeniden açar; burada kişiselleştirilmiş reklam rızanızı geri çekebilir veya değiştirebilirsiniz; ya da
+- Uygulamada **Ayarlar → Gizlilik ayarları** bölümündeki **anahtarı kapatarak**. AB/AEA ve Birleşik Krallık’ta aynı ekrandan Google’ın onay formunu da yeniden açabilirsiniz; ya da
 - Android **Ayarlar → Gizlilik → Reklamlar** bölümünden reklam kimliğinizi silerek.
 
 Geri çekme, o ana kadar yapılan işlemenin hukuka uygunluğunu etkilemez. Geri çektikten sonra yalnızca kişiselleştirilmemiş reklam görürsünüz.
@@ -99,7 +99,7 @@ Ad data is processed on Google’s servers outside Türkiye (mainly in the USA),
 
 ### 5. How Do I Withdraw Consent?
 You can withdraw consent **at any time, without giving reasons**:
-- in the App under **Settings → Privacy settings**: this reopens the AdMob/UMP consent screen, where you can withdraw or change your consent to personalised ads; or
+- by **turning off the toggle** in the App under **Settings → Privacy settings**. In the EU/EEA and the UK, you can also reopen Google’s consent form from the same screen; or
 - by deleting your Advertising ID in Android **Settings → Privacy → Ads**.
 
 Withdrawal does not affect the lawfulness of processing before it. Afterwards you will see only non-personalised ads.
