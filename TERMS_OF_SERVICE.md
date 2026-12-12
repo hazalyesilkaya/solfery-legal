@@ -1,6 +1,6 @@
 # Solfery — Kullanım Koşulları / Terms of Service
 
-**Yürürlük / Effective date:** 24 Kasım 2026 · **Sürüm / Version:** 1.0
+**Yürürlük / Effective date:** 12 Aralık 2026 · **Sürüm / Version:** 1.1
 
 [🇹🇷 Türkçe](#türkçe) · [🇬🇧 English](#english)
 
@@ -21,7 +21,7 @@ Uygulama şu özellikleri sunabilir:
 - gitar tablatürü, imleç takibi, tempo/metronom, yakınlaştırma,
 - tema ve dil ayarları, yer imleri, PDF dışa aktarma,
 - kamu malı eserlerden oluşan çevrimiçi/çevrimdışı nota kütüphanesi,
-- kullanıcının **kendi seçtiği** dosyaları (MIDI, Guitar Pro, PTB, ABC, MusicXML vb.) otomatik olarak notaya dönüştürme (“Nota Üretimi”).
+- kullanıcının **kendi seçtiği** dosyaları (MIDI, Guitar Pro — GPX dosyaları dâhil —, PTB, ABC, MusicXML vb.) ve **kendi yapıştırdığı** gitar tab veya metinleri otomatik olarak notaya/tablatüre dönüştürme (“Nota Üretimi”).
 
 Özellikler önceden bildirim yapılmaksızın değiştirilebilir, eklenebilir veya kaldırılabilir.
 
@@ -33,7 +33,7 @@ Bu Koşullara uymanız şartıyla Geliştirici size, Uygulamayı kişisel ve tic
 
 ### 5. İçerik ve Kullanıcı Sorumluluğu
 
-**5.1 Kullanıcı İçeriği.** Uygulamaya aktardığınız tüm dosyalar ve bunlardan Nota Üretimi ile oluşturulan tüm çıktılar (notalar, tablatürler, PDF’ler vb.) birlikte “Kullanıcı İçeriği”dir ve **tamamen sizin sorumluluğunuzdadır.**
+**5.1 Kullanıcı İçeriği.** Uygulamaya aktardığınız tüm dosyalar, yapıştırdığınız tab ve metinler ve bunlardan Nota Üretimi ile oluşturulan tüm çıktılar (notalar, tablatürler, PDF’ler vb.) birlikte “Kullanıcı İçeriği”dir ve **tamamen sizin sorumluluğunuzdadır.**
 - Uygulama, **yalnızca sizin talimatınızla ve sizin cihazınızda** çalışan teknik bir araçtır.
 - Geliştirici Kullanıcı İçeriğini görmez, denetlemez, seçmez, düzenlemez, barındırmaz, yayımlamaz ve dağıtmaz.
 - Geliştirici Kullanıcı İçeriğinin **eser sahibi, yayıncısı, hak sahibi veya içerik sağlayıcısı değildir.**
@@ -112,7 +112,7 @@ Yürürlükteki hukukun izin verdiği azami ölçüde, Uygulama ve tüm içerik 
 - kesintisiz, hatasız veya virüssüz çalışma,
 - verilerin kaybolmayacağı.
 
-Uygulama ücretsizdir ve müzik eğitiminin, sınav hazırlığının veya profesyonel transkripsiyonun yerine geçmez. Önemli verilerinizi yedeklemek sizin sorumluluğunuzdadır.
+Uygulamanın temel özellikleri ücretsizdir, reklam içerir ve Uygulama müzik eğitiminin, sınav hazırlığının veya profesyonel transkripsiyonun yerine geçmez. Önemli verilerinizi yedeklemek sizin sorumluluğunuzdadır.
 
 ### 11. Sorumluluğun Sınırlandırılması
 **11.1** Yürürlükteki hukukun izin verdiği azami ölçüde Geliştirici aşağıdakilerden **sorumlu değildir:**
@@ -148,7 +148,12 @@ Tüketici olarak hareket ediyorsanız şu düzenlemelerin **emredici hükümleri
 - ikamet ettiğiniz ülkenin tüketici hukuku.
 
 ### 14. Ücretli Özellikler, Abonelikler ve Reklamlar
-**14.1 Kapsam.** Şu an tüm özellikler ücretsizdir. Uygulamada ücretli özellik, tek seferlik satın alma veya abonelik (“Premium”) sunulduğunda bu madde uygulanır.
+**14.1 Kapsam ve ücretli ürünler.** Uygulamanın ücretsiz sürümünde tüm özellikler açıktır ve reklam gösterilir (bkz. §14.11). Reklamları kaldırmak için şu ücretli ürünler sunulur (bu maddede birlikte “Premium”):
+
+- **Solfery Pro:** reklamsız kullanım sağlayan, otomatik yenilenen **aylık** (49,99 TL) veya **yıllık** (349,99 TL) abonelik.
+- **Ömür boyu reklamsız:** reklamsız kullanım sağlayan **tek seferlik** satın alma (599 TL). Bu ürün bir abonelik değildir, **otomatik olarak yenilenmez** ve tekrar ücret alınmaz; **Uygulama yayında kaldığı sürece** geçerlidir.
+
+Belirtilen fiyatlar Türkiye için geçerlidir ve vergiler dâhildir. Türkiye dışında Google Play’in yerel fiyatı uygulanır.
 
 **14.2 Ödeme.**
 - Tüm ödemeler **Google Play Faturalandırma** üzerinden alınır.
@@ -158,11 +163,12 @@ Tüketici olarak hareket ediyorsanız şu düzenlemelerin **emredici hükümleri
 
 **14.3 Otomatik yenileme ve iptal.**
 - Abonelikler, mevcut dönem bitmeden iptal edilmezse **aynı süre için ve o anki fiyattan otomatik olarak yenilenir.**
-- İptal için: Google Play Store → profil simgesi → **Ödemeler ve abonelikler → Abonelikler** → Solfery → **Aboneliği iptal et**.
+- İptal için: Uygulamada **Ayarlar** sayfasının en altındaki **“Aboneliği iptal et”** seçeneği sizi Google Play’e yönlendirir; ya da Google Play Store → profil simgesi → **Ödemeler ve abonelikler → Abonelikler** → Solfery → **Aboneliği iptal et**.
 - **Uygulamayı silmek aboneliği iptal etmez.**
 - İptalden sonra Premium erişiminiz ödenmiş dönemin sonuna kadar devam eder.
+- Bu bent Ömür boyu reklamsız ürününe uygulanmaz; bu ürün yenilenmez ve iptal edilecek bir abonelik yoktur.
 
-**14.4 Ücretsiz deneme.** Ücretsiz deneme sunulursa, süresi ve sonunda ücretlendirmenin başlayacağı satın alma ekranında açıkça gösterilir. Deneme bitmeden iptal etmezseniz ücretli aboneliğe dönüşür.
+**14.4 Ücretsiz deneme.** Solfery Pro **yıllık** planında **7 günlük ücretsiz deneme** sunulur. Deneme **yalnızca yıllık plan** için ve **yalnızca yeni kullanıcılar** için geçerlidir; uygunluk Google Play tarafından Google Play hesabınıza göre belirlenir. Aylık planda ve Ömür boyu reklamsız üründe deneme yoktur. Deneme süresi ve ücretlendirmenin başlayacağı tarih satın alma ekranında açıkça gösterilir. Deneme bitmeden iptal ederseniz ücret alınmaz; iptal etmezseniz deneme, yıllık ücretli aboneliğe dönüşür.
 
 **14.5 Fiyat değişiklikleri.** Abonelik fiyatındaki değişiklikler, Google Play kuralları ve yürürlükteki hukuk çerçevesinde size önceden bildirilir. Gerekli hâllerde yeni fiyat için onayınız alınır. Onay vermezseniz abonelik dönem sonunda sona erer.
 
@@ -177,22 +183,24 @@ Tüketici olarak hareket ediyorsanız şu düzenlemelerin **emredici hükümleri
 - Google’ın iade süresi geçtiyse **yesilkayahazal@gmail.com** adresine başvurabilirsiniz.
 - Ayıplı hizmet dâhil, 6502 sayılı Kanun ve ikamet ettiğiniz ülkenin emredici tüketici hukukundan doğan haklarınız saklıdır.
 
-**14.8 Satın alımların geri yüklenmesi.** Uygulamada hesap sistemi olmadığından satın alımlar **Google hesabınıza** bağlıdır. Cihaz değiştirdiğinizde veya Uygulamayı yeniden yüklediğinizde, aynı Google hesabıyla “Satın alımları geri yükle” seçeneğini kullanabilirsiniz.
+**14.8 Satın alımların geri yüklenmesi.** Uygulamada hesap sistemi olmadığından satın alımlar **Google Play hesabınıza** bağlıdır. Uygulamayı aynı Google Play hesabıyla yeniden yüklediğinizde veya başka bir cihazda kullandığınızda satın alımlarınız **otomatik olarak geri gelir.** Gerekirse **Ayarlar → “Satın alımları geri yükle”** seçeneğini kullanabilirsiniz. Ödüllü reklamla kazanılan reklamsız süre bir satın alma değildir; geri yüklenmez ve başka cihaza aktarılmaz.
 
 **14.9 Premium kapsamındaki değişiklikler.**
-- Premium özellikler geliştirilebilir veya değiştirilebilir.
-- Ödenmiş bir abonelik döneminde Premium’un temel özellikleri **esaslı ölçüde azaltılırsa**, aboneliği iptal edip kalan süre için orantılı iade talep edebilirsiniz.
-- Premium tamamen sonlandırılırsa, aktif abonelere kalan süre için orantılı iade yapılır veya erişimleri dönem sonuna kadar sürdürülür.
+- Premium’un temel vaadi **reklamsız kullanımdır.** Uygulamanın özellikleri ücretsiz sürümde de açıktır; Premium kapsamına ileride ek avantajlar eklenebilir.
+- Ödenmiş bir abonelik döneminde reklamsız kullanım **kaldırılır veya esaslı ölçüde azaltılırsa**, aboneliği iptal edip kalan süre için orantılı iade talep edebilirsiniz.
+- Solfery Pro tamamen sonlandırılırsa, aktif abonelere kalan süre için orantılı iade yapılır veya erişimleri dönem sonuna kadar sürdürülür.
+- Ömür boyu reklamsız ürünü, Uygulama yayında kaldığı sürece reklamsız kullanım sağlar; Uygulamanın yayından kaldırılması hâlinde emredici tüketici hukukundan doğan haklarınız saklıdır.
 
 **14.10 Sorumluluk değişmez.** Premium satın almak, Kullanıcı İçeriği üzerinde size yeni bir hak vermez ve §5, §6 ve §7’deki sorumluluklarınızı değiştirmez.
 
 **14.11 Reklamlar.**
-- Uygulamanın ücretsiz sürümünde, Google AdMob gibi üçüncü taraf reklam ağları aracılığıyla reklam gösterilebilir.
+- Uygulamanın ücretsiz sürümünde **Google AdMob** aracılığıyla reklam gösterilir: **tam ekran (geçiş) reklamlar** ve isteğe bağlı **ödüllü reklamlar**. Banner reklam gösterilmez. **Çalma sırasında reklam gösterilmez.**
 - Reklamların içeriği reklamverenlere ve reklam ağına aittir. Geliştirici reklamları önceden seçmez, onaylamaz ve **reklamı yapılan ürün ya da hizmetleri desteklemez.**
 - Reklamlara tıklayarak gittiğiniz siteler ve yaptığınız alışverişler, yalnızca sizinle ilgili üçüncü taraf arasındadır. Geliştirici bunlardan sorumlu değildir.
 - **Kişiselleştirilmiş reklamlar** yalnızca ayrı olarak verdiğiniz açık rızaya dayanır. Rıza vermezseniz Uygulamayı kullanmaya devam edebilirsiniz; bu durumda size kişiselleştirilmemiş reklamlar gösterilir.
 - Reklam engelleme, sahte tıklama veya gösterim üretme gibi reklam sistemini manipüle eden davranışlar yasaktır.
-- Premium sunulursa, Premium kullanıcılara reklam gösterilip gösterilmeyeceği satın alma ekranında belirtilir.
+- **Solfery Pro ve Ömür boyu reklamsız kullanıcılarına reklam gösterilmez.**
+- **Ödüllü reklam (“1 reklam izle, 1 saat reklamsız”):** İsteğe bağlı olarak bir ödüllü reklamı sonuna kadar izlerseniz, ödülün verildiği andan itibaren **1 saat** boyunca tam ekran reklam gösterilmez. Bu süre **yalnızca o cihazda** geçerlidir; başka cihaza aktarılmaz, satın alma sayılmaz ve geri yüklenmez. Uygulamayı kaldırmak veya uygulama verilerini temizlemek kalan süreyi siler. Reklam yarıda kapatılırsa veya o an gösterilecek reklam bulunamazsa ödül verilmez. Ödüllü reklam izlemek zorunlu değildir.
 
 ### 15. Fesih
 - Koşulları ihlal ederseniz lisansınız kendiliğinden sona erer.
@@ -245,7 +253,7 @@ The App may offer:
 - guitar tablature, cursor following, tempo/metronome and zoom;
 - theme and language settings, bookmarks and PDF export;
 - an online/offline library of public-domain works;
-- automatic conversion of files **you select** (MIDI, Guitar Pro, PTB, ABC, MusicXML, etc.) into notation (“Score Generation”).
+- automatic conversion of files **you select** (MIDI, Guitar Pro — including GPX files —, PTB, ABC, MusicXML, etc.) and guitar tabs or text **you paste** into notation/tablature (“Score Generation”).
 
 Features may change without notice.
 
@@ -256,7 +264,7 @@ You must be at least **13**. If you are under 18, you confirm that a parent or l
 Subject to these Terms, the Developer grants you a **personal, worldwide, non-exclusive, non-transferable, non-sublicensable, revocable** license to use the App for personal, non-commercial purposes on devices you own or control. The App is **licensed, not sold.** All rights not expressly granted are reserved.
 
 ### 5. Content and User Responsibility
-**5.1 User Content.** All files you import and all outputs created through Score Generation (scores, tabs, PDFs, etc.) are “User Content” and are **solely your responsibility.**
+**5.1 User Content.** All files you import, tabs and text you paste, and all outputs created through Score Generation (scores, tabs, PDFs, etc.) are “User Content” and are **solely your responsibility.**
 - The App is a technical tool that runs **only at your direction and on your device**.
 - The Developer does not see, review, select, edit, host, publish or distribute User Content.
 - The Developer is **not the author, publisher, rights holder or content provider** of User Content.
@@ -334,7 +342,7 @@ To the maximum extent permitted by law, the App and all content are provided **�
 - uninterrupted, error-free or virus-free operation;
 - that data will not be lost.
 
-The App is free and does not replace music education, exam preparation or professional transcription. You are responsible for backing up your data.
+The App’s core features are free and include ads, and the App does not replace music education, exam preparation or professional transcription. You are responsible for backing up your data.
 
 ### 11. Limitation of Liability
 **11.1** To the maximum extent permitted by law, the Developer is **not liable** for:
@@ -370,7 +378,12 @@ If you act as a consumer, the **mandatory provisions** of the following prevail 
 - the consumer law of your country of residence.
 
 ### 14. Paid Features, Subscriptions and Ads
-**14.1 Scope.** All features are currently free. This section applies when paid features, one-time purchases or subscriptions (“Premium”) are offered in the App.
+**14.1 Scope and paid products.** In the free version of the App all features are available and ads are shown (see §14.11). The following paid products remove ads (together “Premium” in this section):
+
+- **Solfery Pro:** an auto-renewing **monthly** (TRY 49.99) or **yearly** (TRY 349.99) subscription for ad-free use.
+- **Lifetime Ad-Free:** a **one-time** purchase (TRY 599) for ad-free use. It is not a subscription, **does not renew automatically** and is not charged again; it remains valid **for as long as the App remains available**.
+
+The prices stated apply in Türkiye and include taxes. Outside Türkiye, the local price in Google Play applies.
 
 **14.2 Payment.**
 - All payments are processed through **Google Play Billing**.
@@ -380,11 +393,12 @@ If you act as a consumer, the **mandatory provisions** of the following prevail 
 
 **14.3 Auto-renewal and cancellation.**
 - Subscriptions **renew automatically for the same period at the then-current price** unless cancelled before the current period ends.
-- To cancel: Google Play Store → profile icon → **Payments & subscriptions → Subscriptions** → Solfery → **Cancel subscription**.
+- To cancel: the **“Cancel subscription”** option at the bottom of the App’s **Settings** page takes you to Google Play; or go to Google Play Store → profile icon → **Payments & subscriptions → Subscriptions** → Solfery → **Cancel subscription**.
 - **Uninstalling the App does not cancel a subscription.**
 - After cancellation, Premium access continues until the end of the paid period.
+- This does not apply to Lifetime Ad-Free, which does not renew and has no subscription to cancel.
 
-**14.4 Free trials.** If a free trial is offered, its length and the start of charges are clearly shown on the purchase screen. Unless you cancel before the trial ends, it converts into a paid subscription.
+**14.4 Free trial.** The Solfery Pro **yearly** plan includes a **7-day free trial**. The trial is available **only for the yearly plan** and **only to new users**; eligibility is determined by Google Play based on your Google Play account. There is no trial for the monthly plan or for Lifetime Ad-Free. The trial length and the date charges begin are clearly shown on the purchase screen. If you cancel before the trial ends, you are not charged; otherwise the trial converts into a paid yearly subscription.
 
 **14.5 Price changes.** Subscription price changes are notified to you in advance under Google Play rules and applicable law. Where required, your consent to the new price is requested. If you do not consent, the subscription ends at the end of the period.
 
@@ -399,22 +413,24 @@ If you act as a consumer, the **mandatory provisions** of the following prevail 
 - If Google’s refund window has passed, you may contact **yesilkayahazal@gmail.com**.
 - Your rights under mandatory consumer law, including for defective services, are unaffected.
 
-**14.8 Restoring purchases.** As the App has no accounts, purchases are tied to your **Google account**. When you change devices or reinstall, use “Restore purchases” with the same Google account.
+**14.8 Restoring purchases.** As the App has no accounts, purchases are tied to your **Google Play account**. When you reinstall the App or use it on another device with the same Google Play account, your purchases are **restored automatically.** If needed, use **Settings → “Restore purchases”**. Ad-free time earned through a rewarded ad is not a purchase; it is not restored and does not transfer to other devices.
 
 **14.9 Changes to Premium.**
-- Premium features may evolve or change.
-- If Premium’s core features are **materially reduced** during a paid subscription period, you may cancel and request a pro-rata refund for the remaining period.
-- If Premium is discontinued entirely, active subscribers receive a pro-rata refund or keep access until the end of their period.
+- Premium’s core promise is **ad-free use.** The App’s features are also available in the free version; additional benefits may be added to Premium in the future.
+- If ad-free use is **removed or materially reduced** during a paid subscription period, you may cancel and request a pro-rata refund for the remaining period.
+- If Solfery Pro is discontinued entirely, active subscribers receive a pro-rata refund or keep access until the end of their period.
+- Lifetime Ad-Free provides ad-free use for as long as the App remains available; if the App is withdrawn, your rights under mandatory consumer law are unaffected.
 
 **14.10 No change to responsibility.** Buying Premium grants no rights in User Content and does not change your responsibilities under §§5–7.
 
 **14.11 Ads.**
-- The free version of the App may show ads through third-party ad networks such as Google AdMob.
+- The free version of the App shows ads through **Google AdMob**: **full-screen (interstitial) ads** and optional **rewarded ads**. No banner ads are shown. **No ads are shown during playback.**
 - Ad content belongs to advertisers and the ad network. The Developer does not pre-select or approve ads and **does not endorse advertised products or services.**
 - Sites you visit and purchases you make through ads are solely between you and that third party. The Developer is not responsible for them.
 - **Personalised ads** rely only on your separate, explicit consent. If you do not consent, you can keep using the App and will see non-personalised ads.
 - Manipulating the ad system (e.g. generating fake clicks or impressions) is prohibited.
-- If Premium is offered, the purchase screen states whether Premium users see ads.
+- **Solfery Pro and Lifetime Ad-Free users are not shown ads.**
+- **Rewarded ad (“Watch 1 ad, get 1 hour ad-free”):** If you choose to watch a rewarded ad to the end, no full-screen ads are shown for **1 hour** from when the reward is granted. This time is valid **only on that device**; it does not transfer to other devices, is not a purchase and is not restored. Uninstalling the App or clearing its data removes any remaining time. No reward is granted if the ad is closed early or no ad is available at that moment. Watching rewarded ads is optional.
 
 ### 15. Termination
 - Your license ends automatically if you breach these Terms.
