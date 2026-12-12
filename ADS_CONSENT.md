@@ -1,6 +1,6 @@
 # Solfery — Kişiselleştirilmiş Reklam Açık Rıza Metni / Personalised Ads Consent Notice
 
-**Yürürlük / Effective date:** 24 Kasım 2026 · **Sürüm / Version:** 1.0
+**Yürürlük / Effective date:** 12 Aralık 2026 · **Sürüm / Version:** 1.1
 
 [🇹🇷 Türkçe](#türkçe) · [🇬🇧 English](#english)
 
@@ -9,7 +9,14 @@
 ## Türkçe
 
 ### 1. Bu Metin Ne İçin?
-Bu metin, **yalnızca Uygulamada reklam gösterilmeye başlandığında** kullanılır. Size, kişisel verilerinizin **kişiselleştirilmiş reklam** amacıyla işlenmesine açık rıza verip vermeme seçeneği sunar.
+Uygulamanın ücretsiz sürümünde **Google AdMob** aracılığıyla şu reklamlar gösterilir:
+
+- **Tam ekran (geçiş) reklamlar:** ekranlar arasındaki doğal geçişlerde gösterilir.
+- **Ödüllü reklamlar (isteğe bağlı):** yalnızca siz seçerseniz izlenir; sonuna kadar izlediğinizde o cihazda 1 saat reklamsız kullanım kazanırsınız.
+
+Banner reklam yoktur ve **çalma sırasında reklam gösterilmez.** Solfery Pro aboneleri ve Ömür boyu reklamsız satın alanlar reklam görmez.
+
+Bu metin, size kişisel verilerinizin **kişiselleştirilmiş reklam** amacıyla işlenmesine açık rıza verip vermeme seçeneği sunar. Seçiminiz, Uygulamada Google AdMob’un **Kullanıcı Mesajlaşma Platformu (UMP)** ile gösterilen **onay ekranında** alınır. Bu ekran, gerekli olduğunda Uygulamanın ilk açılışında ve tercihinizi değiştirmek istediğinizde gösterilir; reklamlar bu seçimden sonra yüklenir.
 
 Bu metin [Gizlilik Politikası ve Aydınlatma Metni](privacy.html)’nden **ayrıdır.** Aydınlatma metni yalnızca bilgilendirme amaçlıdır ve onay gerektirmez; bu metin ise **sizin özgür seçiminize** bağlıdır.
 
@@ -28,6 +35,7 @@ Rıza verirseniz, **Hazal Yeşilkaya** (veri sorumlusu) ve reklam ağı **Google
 | Cihaz ve bağlantı bilgileri | IP adresi, cihaz modeli, işletim sistemi, dil |
 | Yaklaşık konum | IP adresinden çıkarılan ülke/şehir düzeyinde konum (kesin GPS konumu **kullanılmaz**) |
 | Reklam etkileşimleri | Gösterilen reklamlar, tıklamalar |
+| Uygulama etkileşimleri ve teşhis | Uygulama etkileşimleri, kilitlenme günlükleri, teşhis ve diğer performans verileri |
 
 Google, bu verileri kendi reklam hizmetleri kapsamında ve [Google Gizlilik Politikası](https://policies.google.com/privacy)’na göre işler. Google’ın reklam verilerini nasıl kullandığı hakkında bilgi: [policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
 
@@ -38,7 +46,7 @@ Reklam verileri Google’ın Türkiye dışındaki (ağırlıklı olarak ABD’d
 
 ### 5. Rızamı Nasıl Geri Çekerim?
 Rızanızı **istediğiniz an, gerekçe göstermeden** geri çekebilirsiniz:
-- Uygulamada **Ayarlar → Reklam tercihleri** bölümünden; veya
+- Uygulamada **Ayarlar → Gizlilik ayarları** bölümünden: bu seçenek AdMob/UMP onay ekranını yeniden açar; burada kişiselleştirilmiş reklam rızanızı geri çekebilir veya değiştirebilirsiniz; ya da
 - Android **Ayarlar → Gizlilik → Reklamlar** bölümünden reklam kimliğinizi silerek.
 
 Geri çekme, o ana kadar yapılan işlemenin hukuka uygunluğunu etkilemez. Geri çektikten sonra yalnızca kişiselleştirilmemiş reklam görürsünüz.
@@ -54,7 +62,14 @@ Reşit olmadığını belirten kullanıcılardan bu rıza istenmez ve bu kullan�
 ## English
 
 ### 1. What Is This For?
-This notice is used **only once the App starts showing ads.** It lets you choose whether to give explicit consent to the processing of your personal data for **personalised advertising.**
+The free version of the App shows the following ads through **Google AdMob**:
+
+- **Full-screen (interstitial) ads:** shown at natural transitions between screens.
+- **Rewarded ads (optional):** watched only if you choose; when you watch one to the end, you get 1 hour of ad-free use on that device.
+
+There are no banner ads and **no ads are shown during playback.** Solfery Pro subscribers and Lifetime Ad-Free purchasers see no ads.
+
+This notice lets you choose whether to give explicit consent to the processing of your personal data for **personalised advertising.** Your choice is collected in the App on the **consent screen** shown through Google AdMob’s **User Messaging Platform (UMP)**. This screen appears when required on first launch, and whenever you want to change your choice; ads are loaded only after you make it.
 
 It is **separate** from the [Privacy Policy](privacy.html). The Privacy Policy is for information only and needs no acceptance; this notice depends on **your free choice.**
 
@@ -73,6 +88,7 @@ If you consent, **Hazal Yeşilkaya** (controller) and the ad network **Google Ad
 | Device and connection data | IP address, device model, OS, language |
 | Approximate location | Country/city level, derived from IP (precise GPS location is **not** used) |
 | Ad interactions | Ads shown, clicks |
+| App interactions and diagnostics | App interactions, crash logs, diagnostics and other performance data |
 
 Google processes this data for its advertising services under the [Google Privacy Policy](https://policies.google.com/privacy). How Google uses ad data: [policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
 
@@ -83,7 +99,7 @@ Ad data is processed on Google’s servers outside Türkiye (mainly in the USA),
 
 ### 5. How Do I Withdraw Consent?
 You can withdraw consent **at any time, without giving reasons**:
-- in the App under **Settings → Ad preferences**; or
+- in the App under **Settings → Privacy settings**: this reopens the AdMob/UMP consent screen, where you can withdraw or change your consent to personalised ads; or
 - by deleting your Advertising ID in Android **Settings → Privacy → Ads**.
 
 Withdrawal does not affect the lawfulness of processing before it. Afterwards you will see only non-personalised ads.
